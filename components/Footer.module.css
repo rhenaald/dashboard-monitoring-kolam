@@ -1,0 +1,13 @@
+.footer {
+  background: var(--black);
+  color: #666;
+  padding: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 4px solid var(--black);
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+}
+
+.footer span { color: var(--yellow); }

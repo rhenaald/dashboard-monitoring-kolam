@@ -1,0 +1,78 @@
+.card {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.15s, box-shadow 0.15s;
+  position: relative;
+  overflow: hidden;
+  animation: slideUp 0.4s ease both;
+}
+
+.card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 11px 11px 0px var(--black);
+}
+
+.accent {
+  height: 8px;
+  width: 100%;
+}
+
+.body {
+  padding: 20px 22px 22px;
+}
+
+.name {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 8px;
+}
+
+.value {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 64px;
+  line-height: 1;
+  letter-spacing: -1px;
+  margin-bottom: 2px;
+  transition: color 0.4s;
+}
+
+.unit {
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  opacity: 0.5;
+  margin-bottom: 14px;
+}
+
+.barTrack {
+  background: var(--black);
+  height: 3px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.barFill {
+  height: 100%;
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.statusLabel {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border: 2px solid var(--black);
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background 0.3s, color 0.3s;
+}
+
+@media (max-width: 1200px) {
+  .value { font-size: 48px; }
+}

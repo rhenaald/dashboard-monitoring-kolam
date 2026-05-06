@@ -1,0 +1,56 @@
+.panel {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.header {
+  background: var(--cyan);
+  border-bottom: var(--border);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: var(--black);
+}
+
+.tabs {
+  display: flex;
+}
+
+.tab {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 6px 12px;
+  border: 2px solid var(--black);
+  cursor: pointer;
+  background: var(--white);
+  margin-left: -2px;
+  transition: all 0.12s;
+  color: var(--black);
+}
+
+.tab.active {
+  background: var(--black);
+  color: var(--yellow);
+}
+
+.tab:hover:not(.active) {
+  background: var(--yellow);
+}
+
+.body {
+  padding: 20px;
+  height: 200px;
+  position: relative;
+}

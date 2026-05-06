@@ -1,0 +1,80 @@
+.panel {
+  background: var(--black);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 28px;
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+  color: var(--yellow);
+}
+
+.state {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 80px;
+  line-height: 1;
+  letter-spacing: -2px;
+  transition: color 0.4s;
+  color: #444;
+}
+
+.state.on  { color: var(--green); }
+.state.off { color: #444; }
+
+.btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.btn {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  padding: 14px 20px;
+  border: 2px solid currentColor;
+  cursor: pointer;
+  transition: all 0.12s;
+  text-align: center;
+  background: transparent;
+}
+
+.btnOn {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.btnOn:hover {
+  background: var(--green);
+  color: var(--black);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--green);
+}
+
+.btnOff {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+.btnOff:hover {
+  background: var(--red);
+  color: var(--white);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--red);
+}
+
+.info {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.6;
+}
+
+.info strong { color: var(--yellow); }

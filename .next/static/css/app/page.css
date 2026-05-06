@@ -1,0 +1,495 @@
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/Header.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+.Header_header__KwdYD {
+  background: var(--black);
+  color: var(--yellow);
+  padding: 0 32px;
+  border-bottom: 4px solid var(--black);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.Header_logo____uDV {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 36px;
+  letter-spacing: 3px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.Header_fish__TGa8U {
+  font-size: 28px;
+  display: inline-block;
+  animation: Header_swim__7lWTc 3s ease-in-out infinite;
+}
+
+@keyframes Header_swim__7lWTc {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  25%       { transform: translateX(4px) rotate(3deg); }
+  75%       { transform: translateX(-4px) rotate(-3deg); }
+}
+
+.Header_right__ya__V {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.Header_mqttLabel__WwMce {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: var(--white);
+  opacity: 0.6;
+}
+
+.Header_pill__ojDM5 {
+  color: var(--black);
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border: 2px solid var(--black);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.3s;
+}
+
+.Header_dot__Xvyy4 {
+  width: 8px;
+  height: 8px;
+  background: var(--black);
+  border-radius: 50%;
+  animation: Header_pulse__4_DEt 1.5s ease-in-out infinite;
+}
+
+@keyframes Header_pulse__4_DEt {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/TickerTape.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.TickerTape_wrap__YcAdk {
+  background: var(--yellow);
+  border-bottom: 3px solid var(--black);
+  overflow: hidden;
+  height: 36px;
+  display: flex;
+  align-items: center;
+}
+
+.TickerTape_ticker__BEWXD {
+  display: flex;
+  gap: 0;
+  animation: TickerTape_ticker__BEWXD 25s linear infinite;
+  white-space: nowrap;
+}
+
+.TickerTape_item__bXeei {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0 24px;
+  color: var(--black);
+  border-right: 3px solid var(--black);
+  height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@keyframes TickerTape_ticker__BEWXD {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/SensorCard.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.SensorCard_card__5YX2r {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  transition: transform 0.15s, box-shadow 0.15s;
+  position: relative;
+  overflow: hidden;
+  animation: SensorCard_slideUp__5GFld 0.4s ease both;
+}
+
+.SensorCard_card__5YX2r:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 11px 11px 0px var(--black);
+}
+
+.SensorCard_accent__H_O7X {
+  height: 8px;
+  width: 100%;
+}
+
+.SensorCard_body__yw5Wb {
+  padding: 20px 22px 22px;
+}
+
+.SensorCard_name__1OZw8 {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.55;
+  margin-bottom: 8px;
+}
+
+.SensorCard_value__ncoVE {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 64px;
+  line-height: 1;
+  letter-spacing: -1px;
+  margin-bottom: 2px;
+  transition: color 0.4s;
+}
+
+.SensorCard_unit__DF2cs {
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  opacity: 0.5;
+  margin-bottom: 14px;
+}
+
+.SensorCard_barTrack__O2og1 {
+  background: var(--black);
+  height: 3px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.SensorCard_barFill__b__nB {
+  height: 100%;
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.SensorCard_statusLabel__160UB {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border: 2px solid var(--black);
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background 0.3s, color 0.3s;
+}
+
+@media (max-width: 1200px) {
+  .SensorCard_value__ncoVE { font-size: 48px; }
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/ChartPanel.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.ChartPanel_panel__vEfts {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+
+.ChartPanel_header__YOz4e {
+  background: var(--cyan);
+  border-bottom: var(--border);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ChartPanel_title__8L5rJ {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: var(--black);
+}
+
+.ChartPanel_tabs__QJ9jr {
+  display: flex;
+}
+
+.ChartPanel_tab__3NdPX {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 6px 12px;
+  border: 2px solid var(--black);
+  cursor: pointer;
+  background: var(--white);
+  margin-left: -2px;
+  transition: all 0.12s;
+  color: var(--black);
+}
+
+.ChartPanel_tab__3NdPX.ChartPanel_active__Gwpx_ {
+  background: var(--black);
+  color: var(--yellow);
+}
+
+.ChartPanel_tab__3NdPX:hover:not(.ChartPanel_active__Gwpx_) {
+  background: var(--yellow);
+}
+
+.ChartPanel_body__PaBZ3 {
+  padding: 20px;
+  height: 200px;
+  position: relative;
+}
+
+/*!******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/AeratorPanel.module.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************/
+.AeratorPanel_panel__1S86R {
+  background: var(--black);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  padding: 28px;
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.AeratorPanel_title__VxSoO {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+  color: var(--yellow);
+}
+
+.AeratorPanel_state__1tOLV {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 80px;
+  line-height: 1;
+  letter-spacing: -2px;
+  transition: color 0.4s;
+  color: #444;
+}
+
+.AeratorPanel_state__1tOLV.AeratorPanel_on__D5OB7  { color: var(--green); }
+.AeratorPanel_state__1tOLV.AeratorPanel_off__Tsmws { color: #444; }
+
+.AeratorPanel_btns__NTbX7 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 12px;
+  gap: 12px;
+}
+
+.AeratorPanel_btn__wgCL9 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  padding: 14px 20px;
+  border: 2px solid currentColor;
+  cursor: pointer;
+  transition: all 0.12s;
+  text-align: center;
+  background: transparent;
+}
+
+.AeratorPanel_btnOn__ANnF_ {
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.AeratorPanel_btnOn__ANnF_:hover {
+  background: var(--green);
+  color: var(--black);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--green);
+}
+
+.AeratorPanel_btnOff__BmNTP {
+  color: var(--red);
+  border-color: var(--red);
+}
+
+.AeratorPanel_btnOff__BmNTP:hover {
+  background: var(--red);
+  color: var(--white);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--red);
+}
+
+.AeratorPanel_info__eqF9o {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.6;
+}
+
+.AeratorPanel_info__eqF9o strong { color: var(--yellow); }
+
+/*!******************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/HistoryTable.module.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************************/
+.HistoryTable_panel__scnLu {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.HistoryTable_header___mol6 {
+  background: var(--black);
+  color: var(--white);
+  padding: 16px 20px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.HistoryTable_count__kwN9l {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #aaa;
+}
+
+.HistoryTable_tableWrap__5zLTd {
+  overflow-x: auto;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.HistoryTable_empty__hjykC {
+  text-align: center;
+  color: #aaa;
+  font-size: 11px;
+  padding: 20px !important;
+}
+
+.HistoryTable_badge__HrCzJ {
+  display: inline-block;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border: 1.5px solid currentColor;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-family: 'Space Mono', monospace;
+}
+
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/AlertPanel.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.AlertPanel_panel__JKc_T {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.AlertPanel_header__ZCvSg {
+  background: var(--red);
+  color: var(--white);
+  padding: 14px 20px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 22px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.AlertPanel_blink__1V8i2 {
+  width: 10px;
+  height: 10px;
+  background: var(--white);
+  border-radius: 50%;
+  animation: AlertPanel_pulse__jNtpX 0.8s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+@keyframes AlertPanel_pulse__jNtpX {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+.AlertPanel_list__GQ4M2 {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.AlertPanel_item__VzYpB {
+  padding: 12px 20px;
+  border-bottom: 2px solid var(--black);
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.AlertPanel_item__VzYpB:last-child { border-bottom: none; }
+
+.AlertPanel_icon__52UrT {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.AlertPanel_text__xNKll { flex: 1 1; }
+
+.AlertPanel_title__Bzf9k {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.AlertPanel_time__vhWJw {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.AlertPanel_empty__JATKb {
+  padding: 24px 20px;
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  color: #aaa;
+  text-align: center;
+}
+
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[7].use[3]!./components/Footer.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+.Footer_footer__pQtti {
+  background: var(--black);
+  color: #666;
+  padding: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 4px solid var(--black);
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+}
+
+.Footer_footer__pQtti span { color: var(--yellow); }
+
